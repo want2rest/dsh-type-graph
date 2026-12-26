@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "分层项目图谱",
-    "description": "SQLite 管理的结构化项目索引：类型化节点与有向边、AST 行索引、局部安全写回、不变量校验。",
+    "title": "类型图",
+    "description": "通用类型图与结构化项目索引：不建图也能用 AST 符号读取与独立文本事务编辑；附 DSH Type Graph 预设关闭原生 read/write/edit/apply_patch；建图后自动注入紧凑项目上下文并同步依赖影响。",
     "detail": "docs/DETAIL.md"
   }
 }

@@ -1,8 +1,8 @@
 {
-  "name": "dsh-layered-data",
+  "name": "dsh-type-graph",
   "version": "0.0.1",
   "type": "module",
-  "description": "结构化项目索引：目录、代码与 Markdown 章节作为可查询节点，支持带哈希守卫的行区间写回。",
+  "description": "通用类型图与结构化编辑：不建图也能用 AST 符号读取和事务文本编辑；建图后同步索引、JS/TS/Python/Go/Java/C/C++ 轻量符号级 calls/refs、项目内依赖影响与紧凑项目上下文；附 DSH Type Graph 专用预设，关闭原生 read/write/edit/apply_patch。",
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
@@ -38,7 +38,11 @@
     "sqlite",
     "tree-sitter",
     "ast",
+    "type-graph",
+    "typed-graph",
     "project-index",
+    "context-injection",
+    "project-memory",
     "agents"
   ],
   "engines": {
@@ -46,10 +50,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/want2rest/dsh-layered-data.git"
+    "url": "git+https://github.com/want2rest/dsh-type-graph.git"
   },
-  "homepage": "https://github.com/want2rest/dsh-layered-data#readme",
+  "homepage": "https://github.com/want2rest/dsh-type-graph#readme",
   "bugs": {
-    "url": "https://github.com/want2rest/dsh-layered-data/issues"
+    "url": "https://github.com/want2rest/dsh-type-graph/issues"
   }
 }

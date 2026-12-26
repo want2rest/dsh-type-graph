@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Layered Data",
-    "description": "Structured project index: directories, code and Markdown sections as queryable nodes with guarded line-range write-back.",
+    "title": "Type Graph",
+    "description": "Universal typed graph with graph-free AST symbol reading and transactional text editing, plus a dedicated Type Graph DSH preset that disables native read/write/edit/apply_patch and enables structured context and dependency impact.",
     "detail": "docs/DETAIL.md"
   }
 }
